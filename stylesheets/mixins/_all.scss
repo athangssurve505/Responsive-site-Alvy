@@ -1,0 +1,33 @@
+@mixin flex($direction: row, $gap: 0, $justify: null, $items: null) {
+    display: flex;
+    flex-direction: $direction;
+    gap: $gap;
+
+    @if $justify !=null {
+        justify-content: $justify ;
+    }
+
+    @if $items !=null {
+        align-items: $items;
+    }
+
+}
+
+@mixin fontStyles($fontsize:1rem,$line-height:1,$opacity:1,$letter-spacing:null, $text-transfrom:none){
+    font-size: $fontsize;
+    line-height: $line-height;
+    opacity:$opacity;
+    text-transform: none;
+     @if $letter-spacing !=null {
+        letter-spacing: $letter-spacing;
+    }
+
+    
+
+}
+
+@mixin img() {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
